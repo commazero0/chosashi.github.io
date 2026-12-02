@@ -1,0 +1,6 @@
+{
+  "name": "登記PDF最適化",
+  "description": "調査士報告方式の15MB申請上限に対応。複数PDFの解像度（DPI）・グレースケール・1-bitモノクロ2値化・背景白飛ばし・文字エッジ強調を一括でブラウザ内圧縮する専門ツール。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
